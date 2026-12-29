@@ -1,6 +1,8 @@
 
 ## Quickstarting LEIA-Solo
 
+Already have a programmed Funcard? Run the [no-flash application check](funcard-smoke.ipynb) to verify the card's APDU interface without rebuilding firmware or connecting a scope.
+
 Congratulation ! You have received your LEIA-Solo board(s) ! Let's start with the overall tooling and board description.
 
 
