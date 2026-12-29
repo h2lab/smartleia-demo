@@ -3,6 +3,8 @@
 
 Already have a programmed Funcard? Run the [no-flash application check](funcard-smoke.ipynb) to verify the card's APDU interface without rebuilding firmware or connecting a scope.
 
+Next, run [One card, two paths](direct-and-pcsc.ipynb) to compare a direct USB command with the same command sent through a PC/SC virtual reader.
+
 Congratulation ! You have received your LEIA-Solo board(s) ! Let's start with the overall tooling and board description.
 
 
